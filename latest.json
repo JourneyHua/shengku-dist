@@ -1,9 +1,9 @@
 {
-  "version": "0.10.13",
-  "zip": "https://github.com/JourneyHua/shengku-dist/releases/download/v0.10.13/Shengku-0.10.13-win-x64.zip",
-  "bytes": 3006663,
-  "sha256": "727b48b96d33ad57bb94461d3ecf28e1948f59e8025be7e31d963e3ea60e10e9",
-  "publishedAt": "2026-11-26T06:26:45Z",
+  "version": "0.10.15",
+  "zip": "https://github.com/JourneyHua/shengku-dist/releases/download/v0.10.15/Shengku-0.10.15-win-x64.zip",
+  "bytes": 3008885,
+  "sha256": "4d263e33ac427fbd401b08b4e38ff43d977b7d88b670e42096700446f25c645b",
+  "publishedAt": "2026-12-02T04:38:13Z",
   "minSchema": 8,
-  "notesUrl": "https://github.com/JourneyHua/shengku-dist/releases/tag/v0.10.13"
+  "notesUrl": "https://github.com/JourneyHua/shengku-dist/releases/tag/v0.10.15"
 }
